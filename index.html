@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Spotify App</title>
+
+    <script src="https://kit.fontawesome.com/16cc4ed1df.js" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <ul>
+            <li class="brand">
+                <img src="logo.png" alt="Spotify">
+                Spotify
+            </li>
+
+            <div class="nav-right">
+                <li>Home</li>
+                <li>Search</li>
+            </div>
+        </ul>
+    </nav>
+
+    <!-- MAIN -->
+    <div class="container">
+
+        <h1>Welcome to My Spotify App</h1>
+
+        <div class="songItemcontainer">
+
+            <!-- SONG 1 -->
+            <div class="songItem" id="song-0">
+
+                <img src="cover.jpg" alt="Song">
+
+                <span class="songName">
+                    Chura Ke Dil Mera
+                </span>
+
+                <span class="songlistplay">
+
+                    <span class="timestamp">
+                        0:00
+
+                        <i
+                            class="fa-solid fa-circle-play songPlayBtn"
+                            data-index="0">
+                        </i>
+
+                    </span>
+                </span>
+
+            </div>
+
+            <!-- SONG 2 -->
+            <div class="songItem" id="song-1">
+
+                <img src="cover.jpg" alt="Song">
+
+                <span class="songName">
+                    Let Me Love You
+                </span>
+
+                <span class="songlistplay">
+
+                    <span class="timestamp">
+                        0:00
+
+                        <i
+                            class="fa-solid fa-circle-play songPlayBtn"
+                            data-index="1">
+                        </i>
+
+                    </span>
+                </span>
+
+            </div>
+
+            <!-- SONG 3 -->
+            <div class="songItem" id="song-2">
+
+                <img src="cover.jpg" alt="Song">
+
+                <span class="songName">
+                    Shape of You
+                </span>
+
+                <span class="songlistplay">
+
+                    <span class="timestamp">
+                        0:00
+
+                        <i
+                            class="fa-solid fa-circle-play songPlayBtn"
+                            data-index="2">
+                        </i>
+
+                    </span>
+                </span>
+
+            </div>
+
+            <!-- SONG 4 -->
+            <div class="songItem" id="song-3">
+
+                <img src="cover.jpg" alt="Song">
+
+                <span class="songName">
+                    Blinding Lights
+                </span>
+
+                <span class="songlistplay">
+
+                    <span class="timestamp">
+                        0:00
+
+                        <i
+                            class="fa-solid fa-circle-play songPlayBtn"
+                            data-index="3">
+                        </i>
+
+                    </span>
+                </span>
+
+            </div>
+
+            <!-- SONG 5 -->
+            <div class="songItem" id="song-4">
+
+                <img src="cover.jpg" alt="Song">
+
+                <span class="songName">
+                    Stay With Me
+                </span>
+
+                <span class="songlistplay">
+
+                    <span class="timestamp">
+                        0:00
+
+                        <i
+                            class="fa-solid fa-circle-play songPlayBtn"
+                            data-index="4">
+                        </i>
+
+                    </span>
+                </span>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- BOTTOM PLAYER -->
+    <div class="bottom">
+
+        <!-- SONG INFO -->
+        <div class="songInfo">
+
+            <img
+                src="cover.jpg"
+                id="currentCover"
+                alt="cover">
+
+            <div class="songMeta">
+
+                <span id="currentSongName">
+                    Chura Ke Dil Mera
+                </span>
+
+                <span id="currentArtist">
+                    Kumar Sanu
+                </span>
+
+            </div>
+
+            <img
+                src="playing.gif"
+                width="30"
+                height="30"
+                alt="playing"
+                id="gif">
+
+        </div>
+
+        <!-- CONTROLS -->
+        <div class="centerControls">
+
+            <!-- Shuffle -->
+            <i
+                class="fa-solid fa-shuffle controlBtn"
+                id="shuffleBtn">
+            </i>
+
+            <!-- Previous -->
+            <i
+                class="fa-solid fa-2x fa-backward-step controlBtn"
+                id="prevBtn">
+            </i>
+
+            <!-- Play -->
+            <i
+                class="fa-solid fa-3x fa-circle-play controlBtn"
+                id="masterPlay">
+            </i>
+
+            <!-- Next -->
+            <i
+                class="fa-solid fa-2x fa-forward-step controlBtn"
+                id="nextBtn">
+            </i>
+
+            <!-- Repeat -->
+            <i
+                class="fa-solid fa-repeat controlBtn"
+                id="repeatBtn">
+            </i>
+
+        </div>
+
+        <!-- PROGRESS -->
+        <div class="progressSection">
+
+            <span id="currentTime">
+                0:00
+            </span>
+
+            <input
+                type="range"
+                id="myProgressBar"
+                min="0"
+                max="100"
+                value="0">
+
+            <span id="totalTime">
+                0:00
+            </span>
+
+        </div>
+
+        <!-- VOLUME -->
+        <div class="volumeSection">
+
+            <i
+                class="fa-solid fa-volume-high"
+                id="volumeIcon">
+            </i>
+
+            <input
+                type="range"
+                id="volumeBar"
+                min="0"
+                max="100"
+                value="100">
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
